@@ -1,6 +1,7 @@
 Yapılandırma dosyasında yapılması gerekenler:
 
-Login yetkisi olan bir kullanıcı ile db oluşurulmalı ve DB bölümünde bu bilgiler belirtilmeli 
+Login yetkisi olan bir kullanıcı ile db oluşurulmalı ve DB bölümünde bu bilgiler belirtilmeli
+
        [DB] host: 127.0.0.1
        port: 5432
        database: veritabaninin_adi 
