@@ -1,23 +1,27 @@
 Yapılandırma dosyasında yapılması gerekenler:
 
-   Login yetkisi olan bir kullanıcı ile db oluşurulmalı ve DB bölümünde bu bilgiler belirtilmeli 
+Login yetkisi olan bir kullanıcı ile db oluşurulmalı ve DB bölümünde bu bilgiler belirtilmeli 
        [DB] host: 127.0.0.1
        port: 5432
        database: veritabaninin_adi 
        dbuser: veritabaninin_owner'ı (login yetkisi olmalı)
        pass: db_parola
 
-    [DJANGO] sekmesi altında random karakterlerden oluşan uygulamanın güvenliği için kullanılan secret_key parametresi
+[DJANGO] sekmesi altında random karakterlerden oluşan uygulamanın güvenliği için kullanılan secret_key parametresi
 
-[DJANGO] secret_key: rastgele oluşturulmuş karakterler
+    [DJANGO] secret_key: rastgele oluşturulmuş karakterler
 
-*** settings.py içerisinde:
+***
 
-COMMON_CONFIG_FILE: Yapilandirma dosyasının yolu
-EMAIL_FROM_ADDRESS: Sistemden gönderilecek maillerin hangi from adresinden gönderileceği
-PREFERENCE_LIMIT: Kurs tercih limiti
-ADDITION_PREFERENCE_LIMIT: Ek tercih limiti (ek tercih hakkı verilmeyecekse 0 olmalı.) ACCOMODATION_PREFERENCE_LIMIT: Konaklama tercih limiti
-TRANSPORTATION: Bu değişken eğitmenlerin ek bilgilerinde kullanılıyor. etkinliğe ulaşım seçenekleri REQUIRE_TRAINESS_APPROVE: Katılımcılar kabul edildikten sonra tekrar geleceği teyit ettirilecek mi? true: katılımcı onayı gerekiyor false: gerekmiyor
+settings.py içerisinde:
+
+    COMMON_CONFIG_FILE: Yapilandirma dosyasının yolu
+    EMAIL_FROM_ADDRESS: Sistemden gönderilecek maillerin hangi from adresinden gönderileceği
+    PREFERENCE_LIMIT: Kurs tercih limiti
+    ADDITION_PREFERENCE_LIMIT: Ek tercih limiti (ek tercih hakkı verilmeyecekse 0 olmalı.)
+    ACCOMODATION_PREFERENCE_LIMIT: Konaklama tercih limiti
+    TRANSPORTATION: Bu değişken eğitmenlerin ek bilgilerinde kullanılıyor. etkinliğe ulaşım seçenekleri
+    REQUIRE_TRAINESS_APPROVE: Katılımcılar kabul edildikten sonra tekrar geleceği teyit ettirilecek mi? true: katılımcı onayı gerekiyor false: gerekmiyor
 
 - Admin panelden yapılması gerekenler:
 
