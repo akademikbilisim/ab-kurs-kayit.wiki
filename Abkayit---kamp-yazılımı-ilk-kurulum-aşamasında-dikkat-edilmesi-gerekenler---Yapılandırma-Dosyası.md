@@ -24,7 +24,9 @@ settings.py içerisinde:
     TRANSPORTATION: Bu değişken eğitmenlerin ek bilgilerinde kullanılıyor. etkinliğe ulaşım seçenekleri
     REQUIRE_TRAINESS_APPROVE: Katılımcılar kabul edildikten sonra tekrar geleceği teyit ettirilecek mi? true: katılımcı onayı gerekiyor false: gerekmiyor
 
-- Admin panelden yapılması gerekenler:
+***
+
+Admin panelden yapılması gerekenler:
 
     Sites bölümünden yeni bir site eklemek aktifleştirmek.
 Siteyi eklerken etkinliğin adı, yılı, url'i,is_active=True, başvuru başlangıç bitiş, etkinlik başlangıç bitiş tarihleri belirtilmeli. Ayrıca yine site eklerken tercih limiti kadar Kabul tarihi eklemek gerekiyor.
