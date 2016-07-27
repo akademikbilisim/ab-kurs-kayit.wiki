@@ -1,8 +1,10 @@
 
 *** Sistemden gönderilen e-postalar: E-mail template'i admin arayüzünden eklenebilir ve şu bileşenlerden oluşur: operation_name: hangi islemden sonra gönderilecek ise o işlemin ismi. Bu isimler sabittir. Şunlardan biri olmalı: send_activation_key: kullanıcı sisteme ilk kayıt olduğunda gönderilen aktivasyon maili send_reset_password_key: parola sıfırlama adımında anahtarın gönderildiği mail, preference_saved: tercihler kaydedildiğinde gönderilen e-posta inform_trainers_about_changes: bir kullanıcı öncelikli bir tercihine seçilirse ve daha önceden daha az öncelikli bir kursa seçilmişse bu kursun eğitmenlerine gönderilen bilgilendirme maili inform_about_changes: bir kursta bir eğitmen değişiklik yaptıysa diğer eğitmenlere gönderilecek mail subject: mailin konusu body_html: django template dilinde olmalı aşağıda örnekleri var. site: e-postanın kullanılacaği etkinlik Aşağıdaki örnek içeriklere göre bu şablonlar db'de oluşturulmalı
 
-*** İşlemlere göre e-postanın içerikleri: *** send_activation_key ***(signals.py)
+*** İşlemlere göre e-postanın içerikleri:
 
+*** send_activation_key ***(signals.py)
+***
 Merhaba {{user.first_name}} {{user.last_name}},
 
 Akademik Bilişim kayıt sistemine hoşgeldiniz.
@@ -14,6 +16,7 @@ E-posta : {{user.username}}
 Hesabınız ile ilgili işlemlere devam edebilmek için aşağıdaki linke tıklayarak hesabınızı aktif etmelisiniz.
 {{domain}}/accounts/active/done/{{activation_key}}
 
+***
 send_confirm_subject
 
 {{ site.name }} {{ site.year }}
