@@ -1,6 +1,6 @@
 Akademik Bilişim Konferansı Öncesi kurs kayıt ve izleme araçları
 
-Gereksinimler:
+Bağımlılıklar:
 
     Django 1.8.13
     Python 2.7
