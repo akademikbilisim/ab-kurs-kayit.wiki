@@ -11,6 +11,10 @@ REQUIRE_TRAINESS_APPROVE = False ise For Trainess =True olan bir Kabul tarihi ol
 Sadece bir view's yönlendirme yapılacaksa: Örneğin katılım kayit için şöyle bir html olmalı: 
 
 
+## Sistem bazlı yapılması gerekenler:
+
+Projeyi çalıştırırken ABKURSKAYITDEBUG ortam değişkenini boş olmayan bir değere tanımlarsanız proje DEBUG ayarı True olarak çalışacaktır. DEBUG ayarının açık olması geliştirme ortamında projenin kullanıcıve statik dosyaların sunulmasını, hataları açıklayıcı şekilde gösterilmesini ve sql sorgularının istendiğinde takip edilebilmesini sağlamaktadır.
+
 ## Yapılandırma dosyasında yapılması gerekenler:
 
 Login yetkisi olan bir kullanıcı ile db oluşurulmalı ve DB bölümünde bu bilgiler belirtilmeli
