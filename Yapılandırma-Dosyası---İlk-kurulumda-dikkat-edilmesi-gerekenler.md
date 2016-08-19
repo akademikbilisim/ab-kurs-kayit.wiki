@@ -224,3 +224,7 @@ to: data\['course'].trainer.all().values_list('user__username', flat=True)
     {% for cp in course_prefs %}
     {{ cp.preference_order }}. tercih: {{ cp.course.no }} - {{ cp.course.name }}<br>
     {% endfor %}
+
+# Profil ayarlarında *** Yaşadığınız Şehir *** Adlı bölümde, şehirlerin ülkeye göre listelenmesi için yapılması gerekenler : 
+
+`python manage.py cities_light` adlı komutu çalıştırmanız gerekiyor.
